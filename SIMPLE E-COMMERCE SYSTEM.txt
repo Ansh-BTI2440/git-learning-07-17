@@ -1,0 +1,37 @@
+SIMPLE E-COMMERCE SYSTEM
+
+Class: Customer
+
+- customerId
+- customerName
+
+- login()
+- viewProducts()
+
+
+Class: Cart
+
+- productName
+- quantity
+
+- addItem()
+- removeItem()
+- viewCart()
+
+
+Class: Order
+
+- orderId
+- totalAmount
+
+- placeOrder()
+- cancelOrder()
+
+
+Class: Payment
+
+- paymentMode
+- amount
+
+- makePayment()
+- status()
